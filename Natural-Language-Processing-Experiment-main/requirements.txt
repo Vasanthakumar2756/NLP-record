@@ -1,0 +1,14 @@
+nltk
+spacy
+datasets
+transformers
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+gensim
+evaluate
+accelerate
+seqeval

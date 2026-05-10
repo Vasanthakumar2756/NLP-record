@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and model artifacts
+data/
+datasets/
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Environments
+.env
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
